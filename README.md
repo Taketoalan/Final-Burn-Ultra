@@ -27,6 +27,10 @@ directamente en el emulador.
 
 ![img2](/data/img2.png)
 
+## Ventana de Información del Frontend
+
+![img3](/data/img3.png)
+
 ## Requisitos
 
 - Linux con GTK 3.
