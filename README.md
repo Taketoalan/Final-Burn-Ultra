@@ -1,4 +1,5 @@
 # FB Neo Ultra v.1.56
+![icono](/data/icono.svg)
 
 Frontend GTK3 en C++ para **FinalBurn Neo**. Navega tu biblioteca de ROMs, consulta
 metadatos de los juegos, marca favoritos, filtra por sistema y lanza los títulos
