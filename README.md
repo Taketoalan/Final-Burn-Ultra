@@ -19,8 +19,13 @@ directamente en el emulador.
 - Generación de metadatos DAT desde la propia aplicación (`fbneo -dat`).
 - Preferencias persistentes y atajos de teclado.
 
-Ventana Principal del Frontend
+## Ventana Principal del Frontend
+
 ![img1](/data/img1.png)
+
+## Ventana de Configuración del Frontend
+
+![img2](/data/img2.png)
 
 ## Requisitos
 
