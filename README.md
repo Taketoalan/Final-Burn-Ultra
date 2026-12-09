@@ -19,6 +19,9 @@ directamente en el emulador.
 - Generación de metadatos DAT desde la propia aplicación (`fbneo -dat`).
 - Preferencias persistentes y atajos de teclado.
 
+Ventana Principal del Frontend
+![img1](/data/img1.png)
+
 ## Requisitos
 
 - Linux con GTK 3.
