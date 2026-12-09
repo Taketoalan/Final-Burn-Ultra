@@ -177,5 +177,5 @@ FBNeo-Ultra/
 
 ## Aviso legal
 
-Este proyecto no incluye ROMs, BIOS ni el emulador FinalBurn Neo. Usa únicamente
+Este proyecto no incluye ROMs, BIOS. Usa únicamente
 copias de juegos que poseas legalmente y respeta la legislación de tu país.
